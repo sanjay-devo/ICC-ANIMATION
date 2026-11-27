@@ -49,7 +49,7 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 .wifi circle{fill:#ee8a2c;opacity:0}
 .go .wifi circle{animation:pop2 .4s ease 2.1s both}
 @keyframes pop2{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.icc{font-family:'Alfa Slab One',Georgia,serif;font-size:132px;fill:#ee8a2c;stroke:#ee8a2c;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle;opacity:0;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 4px 3px rgba(150,70,0,.35))}
+.icc{fill:#ee8a2c;stroke:#ee8a2c;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;opacity:0;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 4px 3px rgba(150,70,0,.35))}
 .go .icc{animation:iccpop .7s cubic-bezier(.2,1.6,.4,1) 2.8s both}
 @keyframes iccpop{from{opacity:0;transform:scale(.2) rotate(-12deg)}to{opacity:1;transform:none}}
 .slot{fill:#2f9a3a;stroke:#fff;stroke-width:4;opacity:0}
@@ -61,8 +61,9 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 @keyframes streak{0%{left:-700px;opacity:0}15%{opacity:1}85%{opacity:1}100%{left:1400px;opacity:0}}
 /* text */
 .txt{position:absolute;left:622px;white-space:nowrap}
-#india{top:170px;font-family:'Alfa Slab One',Georgia,serif;font-size:196px;line-height:1;color:#ee8a2c;letter-spacing:-2px;
+#india{top:170px;line-height:1;color:#ee8a2c;
   text-shadow:0 2px 0 #d9731a,0 6px 0 #c4660f,0 12px 12px rgba(0,0,0,.25);clip-path:inset(-20% 100% -20% 0);opacity:0}
+#india svg{display:block;filter:drop-shadow(0 2px 0 #d9731a) drop-shadow(0 6px 0 #c4660f) drop-shadow(0 12px 6px rgba(0,0,0,.25))}
 .go #india{animation:rev 1s cubic-bezier(.3,.7,.2,1) 5.2s both}
 @keyframes rev{from{clip-path:inset(-20% 100% -20% 0);opacity:1;transform:translateX(-40px)}to{clip-path:inset(-20% -5% -20% 0);opacity:1;transform:none}}
 #cafe{top:360px;font-family:'Montserrat','Arial Black',sans-serif;font-style:italic;font-weight:900;font-size:84px;line-height:1;color:#2f9a3a;
@@ -97,7 +98,9 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
      <rect class="stand" x="-14" y="46" width="28" height="30"/>
      <rect class="stand" x="-68" y="76" width="136" height="14" rx="3"/>
      <rect class="slot" x="-30" y="40" width="60" height="9" rx="4.5"/>
-     <text class="icc" x="0" y="10">icc</text>
+     <svg x="-89.958" y="-91.772" width="179.916" height="132" viewBox="0 0 1363 1000" overflow="visible" aria-label="icc">
+       <g class="icc"><g transform="translate(0 771) scale(1 -1)"><path d="M119 545Q91 546 74.5 563.5Q58 581 59 606Q60 641 93.0 671.5Q126 702 164 701Q191 700 209.0 682.0Q227 664 227 638Q226 602 192.0 573.0Q158 544 119 545ZM85 139 84 323Q84 346 76.5 362.0Q69 378 60.0 384.0Q51 390 43.5 397.5Q36 405 36.0 415.0Q36 425 42.5 431.0Q49 437 68 446Q98 461 141.5 475.5Q185 490 197 490Q210 491 215.5 483.5Q221 476 221 460L220 323V139Q220 107 227.5 88.0Q235 69 244.0 63.5Q253 58 260.5 48.5Q268 39 268 25Q268 0 224 0H81Q35 0 35 26Q35 40 43.0 49.0Q51 58 60.0 63.5Q69 69 77.0 88.0Q85 107 85 139Z M575 -10Q465 -10 399.5 58.5Q334 127 334 224Q334 338 410.0 414.0Q486 490 595 490Q685 490 741.0 440.5Q797 391 797 324Q797 291 778.5 273.0Q760 255 733 255Q682 255 666 318Q636 425 564 426Q517 426 490.5 389.5Q464 353 464 293Q464 200 510.5 143.5Q557 87 635 87Q676 87 706.0 102.5Q736 118 768 147Q784 161 795.0 152.0Q806 143 799 121Q782 71 724.0 30.5Q666 -10 575 -10Z M1106 -10Q996 -10 930.5 58.5Q865 127 865 224Q865 338 941.0 414.0Q1017 490 1126 490Q1216 490 1272.0 440.5Q1328 391 1328 324Q1328 291 1309.5 273.0Q1291 255 1264 255Q1213 255 1197 318Q1167 425 1095 426Q1048 426 1021.5 389.5Q995 353 995 293Q995 200 1041.5 143.5Q1088 87 1166 87Q1207 87 1237.0 102.5Q1267 118 1299 147Q1315 161 1326.0 152.0Q1337 143 1330 121Q1313 71 1255.0 30.5Q1197 -10 1106 -10Z"/></g></g>
+      </svg>
      <g class="wifi" transform="translate(-75 -112) scale(1.15)">
       <circle cx="0" cy="0" r="7"/>
       <path d="M-14 -14A20 20 0 0 1 14 -14"/>
@@ -109,7 +112,7 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
   </div>
   <div class="streak"></div>
   <div class="flash"></div>
-  <div class="txt" id="india">india</div>
+  <div class="txt" id="india"><svg xmlns="http://www.w3.org/2000/svg" width="465.108" height="196" viewBox="0 0 2373 1000" role="img" aria-label="india"><g transform="translate(0 771) scale(1 -1)"><path d="M119 545Q91 546 74.5 563.5Q58 581 59 606Q60 641 93.0 671.5Q126 702 164 701Q191 700 209.0 682.0Q227 664 227 638Q226 602 192.0 573.0Q158 544 119 545ZM85 139 84 323Q84 346 76.5 362.0Q69 378 60.0 384.0Q51 390 43.5 397.5Q36 405 36.0 415.0Q36 425 42.5 431.0Q49 437 68 446Q98 461 141.5 475.5Q185 490 197 490Q210 491 215.5 483.5Q221 476 221 460L220 323V139Q220 107 227.5 88.0Q235 69 244.0 63.5Q253 58 260.5 48.5Q268 39 268 25Q268 0 224 0H81Q35 0 35 26Q35 40 43.0 49.0Q51 58 60.0 63.5Q69 69 77.0 88.0Q85 107 85 139Z M853 285V139Q853 107 860.5 88.0Q868 69 877.5 63.5Q887 58 894.5 48.5Q902 39 902 25Q902 0 858 0H715Q669 0 669 26Q669 40 676.5 49.0Q684 58 693.5 63.5Q703 69 710.5 88.0Q718 107 718 139V270Q718 332 695.5 369.5Q673 407 624 406Q584 406 555.0 375.5Q526 345 521 289V139Q521 107 528.5 88.0Q536 69 545.0 63.5Q554 58 561.5 48.5Q569 39 569 25Q569 0 525 0H382Q336 0 336 26Q336 40 344.0 49.0Q352 58 361.0 63.5Q370 69 378.0 88.0Q386 107 386 139V329Q386 367 355 390Q336 403 336 418Q336 430 342.5 437.0Q349 444 368 452Q394 465 432.0 476.5Q470 488 483 489Q507 489 507 459V404Q567 490 673 490Q762 490 807.5 436.5Q853 383 853 285Z M1456 677 1455 540 1453 151Q1453 126 1462.0 110.5Q1471 95 1482.5 90.5Q1494 86 1503.0 79.5Q1512 73 1512 64Q1512 46 1479 27Q1455 15 1420.0 3.5Q1385 -8 1365 -8Q1344 -8 1334.5 5.5Q1325 19 1323 51L1322 71Q1264 -13 1160 -9Q1072 -7 1016.0 54.5Q960 116 960 213Q960 335 1039.0 412.5Q1118 490 1213 490Q1273 490 1319 464V539Q1319 569 1307.0 585.5Q1295 602 1283.5 611.0Q1272 620 1272 632Q1272 649 1303 663Q1333 677 1376.5 691.5Q1420 706 1433 707Q1456 707 1456 677ZM1219 77Q1262 77 1288.0 108.5Q1314 140 1319 188V248Q1315 321 1297 358Q1265 427 1197 427Q1146 427 1117.5 385.5Q1089 344 1089 274Q1089 185 1127.0 131.0Q1165 77 1219 77Z M1647 545Q1619 546 1602.5 563.5Q1586 581 1587 606Q1588 641 1621.0 671.5Q1654 702 1692 701Q1719 700 1737.0 682.0Q1755 664 1755 638Q1754 602 1720.0 573.0Q1686 544 1647 545ZM1613 139 1612 323Q1612 346 1604.5 362.0Q1597 378 1588.0 384.0Q1579 390 1571.5 397.5Q1564 405 1564.0 415.0Q1564 425 1570.5 431.0Q1577 437 1596 446Q1626 461 1669.5 475.5Q1713 490 1725 490Q1738 491 1743.5 483.5Q1749 476 1749 460L1748 323V139Q1748 107 1755.5 88.0Q1763 69 1772.0 63.5Q1781 58 1788.5 48.5Q1796 39 1796 25Q1796 0 1752 0H1609Q1563 0 1563 26Q1563 40 1571.0 49.0Q1579 58 1588.0 63.5Q1597 69 1605.0 88.0Q1613 107 1613 139Z M2303 296V135Q2303 107 2312.5 93.5Q2322 80 2334.0 79.0Q2346 78 2355.5 74.5Q2365 71 2365 62Q2365 37 2333.0 15.5Q2301 -6 2266 -6Q2196 -6 2181 63Q2119 -9 2018 -9Q1947 -9 1897.0 31.5Q1847 72 1847 141Q1847 213 1908.5 258.0Q1970 303 2069 303Q2126 303 2172 288Q2165 349 2135.0 376.0Q2105 403 2049 403Q1996 403 1935 369Q1920 359 1909.5 369.0Q1899 379 1910 397Q1931 432 1986.5 461.0Q2042 490 2105 490Q2203 490 2253.0 437.5Q2303 385 2303 296ZM2067 63Q2105 63 2139.0 88.0Q2173 113 2174 143Q2174 178 2173 211Q2172 229 2146.5 240.5Q2121 252 2083 252Q2031 252 2000.0 226.0Q1969 200 1970 155Q1970 113 1996.5 88.0Q2023 63 2067 63Z" fill="#ee8a2c"/></g></svg></div>
   <div class="txt" id="cafe">CYBER CAFE</div>
   <i class="sp" style="left:700px;top:470px;animation-delay:6.4s"></i>
   <i class="sp" style="left:930px;top:300px;animation-delay:6.9s"></i>
