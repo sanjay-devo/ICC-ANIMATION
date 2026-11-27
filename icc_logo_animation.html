@@ -55,7 +55,7 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 .icc{font-family:'Alfa Slab One',Georgia,serif;font-size:132px;fill:#ee8a2c;stroke:#ee8a2c;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle;opacity:0;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 4px 3px rgba(150,70,0,.35))}
 .go .icc{animation:iccpop .7s cubic-bezier(.2,1.6,.4,1) 2.8s both}
 @keyframes iccpop{from{opacity:0;transform:scale(.2) rotate(-12deg)}to{opacity:1;transform:none}}
-.slot{fill:#f3f3f3;stroke:#2f9a3a;stroke-width:3;opacity:0}
+.slot{fill:#2f9a3a;stroke:#fff;stroke-width:4;opacity:0}
 .go .slot{animation:fin 1s ease 2.4s both}
 /* streak */
 .streak{position:absolute;top:352px;left:-700px;width:700px;height:14px;border-radius:7px;
@@ -78,6 +78,8 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:#ffc15a;box-shadow:0 0 8px #ffb347;opacity:0}
 .go .sp{animation:tw 2.4s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:0;transform:translateY(0) scale(.5)}50%{opacity:1;transform:translateY(-18px) scale(1.2)}}
+.bottom-line{fill:none;stroke:#2f9a3a;stroke-width:22;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:300;stroke-dashoffset:300;filter:drop-shadow(0 0 8px rgba(80,255,110,.9))}
+.go .bottom-line{animation:draw .9s ease 1.3s forwards,calm2 .8s ease 2.4s forwards}
 </style>
 </head>
 <body>
@@ -94,10 +96,11 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
     <g class="comet"><circle cx="840" cy="360" r="9" fill="#fff" style="filter:drop-shadow(0 0 14px #ff9a1f) drop-shadow(0 0 28px #ffb347)"/></g>
     <g transform="translate(640 360)">
      <rect class="glass" x="-130" y="-100" width="260" height="145" rx="10"/>
-     <path class="mon-line" d="M -130 -100 H -95 M -55 -100 H 120 Q 130 -100 130 -90 V 35 Q 130 45 120 45 H -120 Q -130 45 -130 35 V -90 Q -130 -100 -120 -100"/>
+     <path class="mon-line" d="M -130 -100 H -95 M -55 -100 H 120 Q 130 -100 130 -90 V 35 Q 130 45 120 45 M -120 45 Q -130 45 -130 35 V -90 Q -130 -100 -120 -100"/>
+     <path class="bottom-line" d="M -120 45 H 120"/>
      <rect class="stand" x="-14" y="46" width="28" height="30"/>
      <rect class="stand" x="-68" y="76" width="136" height="14" rx="3"/>
-     <rect class="slot" x="-26" y="26" width="52" height="11" rx="5.5"/>
+     <rect class="slot" x="-30" y="38" width="60" height="9" rx="4.5"/>
      <text class="icc" x="0" y="10">icc</text>
      <g class="wifi" transform="translate(-75 -112)">
       <circle cx="0" cy="0" r="7"/>
