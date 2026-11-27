@@ -11,7 +11,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#14171a;--ink:#e6e8ea;--btn:#e6e8ea;--btnt:#14171a}}
 :root[data-theme="dark"]{--page:#14171a;--ink:#e6e8ea;--btn:#e6e8ea;--btnt:#14171a}
 html,body{height:100%;margin:0}
-body{background:var(--page);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:system-ui,sans-serif;overflow:hidden}
+body{background:var(--page);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:system-ui,sans-serif;overflow:hidden}
 #wrap{width:min(100vw,calc((100vh - 70px)*16/9));aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:6px}
 #stage{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;
   background:radial-gradient(ellipse at 50% 45%,#f7f8f8 0%,#dfe2e3 55%,#bfc4c6 100%);overflow:hidden}
@@ -78,7 +78,6 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:#ffc15a;box-shadow:0 0 8px #ffb347;opacity:0}
 .go .sp{animation:tw 2.4s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:0;transform:translateY(0) scale(.5)}50%{opacity:1;transform:translateY(-18px) scale(1.2)}}
-button{background:var(--btn);color:var(--btnt);border:0;border-radius:999px;padding:10px 22px;font-size:15px;font-weight:600;cursor:pointer}
 </style>
 </head>
 <body>
@@ -119,7 +118,6 @@ button{background:var(--btn);color:var(--btnt);border:0;border-radius:999px;padd
   <i class="sp" style="left:420px;top:520px;animation-delay:7.9s"></i>
  </div>
 </div>
-<button id="replay">▶ Replay</button>
 <script>
 (function(){
   var wrap=document.getElementById('wrap'),stage=document.getElementById('stage'),timer;
@@ -132,7 +130,6 @@ button{background:var(--btn);color:var(--btnt);border:0;border-radius:999px;padd
     timer=setTimeout(play,10500);
   }
   window.addEventListener('resize',fit);
-  document.getElementById('replay').onclick=play;
   fit();
   (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(function(){fit();play()});
 })();
