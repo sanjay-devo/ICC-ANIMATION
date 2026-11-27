@@ -12,7 +12,7 @@
 :root[data-theme="dark"]{--page:#14171a;--ink:#e6e8ea;--btn:#e6e8ea;--btnt:#14171a}
 html,body{height:100%;margin:0}
 body{background:var(--page);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:system-ui,sans-serif;overflow:hidden}
-#wrap{width:min(100vw,calc((100vh - 70px)*16/9));aspect-ratio:16/9;position:relative;overflow:hidden;border:1px solid #ee8a2c;border-radius:10px;box-sizing:border-box}
+#wrap{width:min(100vw,calc((100vh - 70px)*1280/500));aspect-ratio:1280/500;position:relative;overflow:hidden;border:1px solid #ee8a2c;border-radius:10px;box-sizing:border-box}
 #stage{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;
   background:#fdfbf7;overflow:hidden}
 /* grid floor */
@@ -120,7 +120,7 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 <script>
 (function(){
   var wrap=document.getElementById('wrap'),stage=document.getElementById('stage'),timer;
-  function fit(){stage.style.transform='scale('+(wrap.clientWidth/1280)+')'}
+  function fit(){var s=wrap.clientWidth/1280;stage.style.transform='translateY('+(-110*s)+'px) scale('+s+')'}
   function play(){
     clearTimeout(timer);
     stage.classList.remove('go');
