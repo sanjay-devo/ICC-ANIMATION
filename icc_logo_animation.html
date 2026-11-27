@@ -36,7 +36,7 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 .comet{transform-origin:640px 360px;opacity:0}
 .go .comet{animation:orbit 1.5s cubic-bezier(.5,0,.2,1) .2s both}
 @keyframes orbit{0%{transform:rotate(-90deg);opacity:1}92%{opacity:1}100%{transform:rotate(270deg);opacity:0}}
-.mon-line{fill:none;stroke:#2f9a3a;stroke-width:14;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;filter:drop-shadow(0 0 8px rgba(80,255,110,.9))}
+.mon-line{fill:none;stroke:#2f9a3a;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;filter:drop-shadow(0 0 8px rgba(80,255,110,.9))}
 .go .mon-line{animation:draw .9s ease 1.3s forwards,calm2 .8s ease 2.4s forwards}
 @keyframes calm2{to{filter:drop-shadow(0 0 0 rgba(80,255,110,0))}}
 .glass{fill:#fff;opacity:0}
@@ -52,7 +52,7 @@ body{background:var(--page);display:flex;flex-direction:column;align-items:cente
 .wifi circle{fill:#ee8a2c;opacity:0}
 .go .wifi circle{animation:pop2 .4s ease 2.1s both}
 @keyframes pop2{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.icc{font-family:'Alfa Slab One',Georgia,serif;font-size:132px;fill:#ee8a2c;text-anchor:middle;opacity:0;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 4px 3px rgba(150,70,0,.35))}
+.icc{font-family:'Alfa Slab One',Georgia,serif;font-size:132px;fill:#ee8a2c;stroke:#ee8a2c;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;text-anchor:middle;opacity:0;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 4px 3px rgba(150,70,0,.35))}
 .go .icc{animation:iccpop .7s cubic-bezier(.2,1.6,.4,1) 2.8s both}
 @keyframes iccpop{from{opacity:0;transform:scale(.2) rotate(-12deg)}to{opacity:1;transform:none}}
 .slot{fill:#f3f3f3;stroke:#2f9a3a;stroke-width:3;opacity:0}
